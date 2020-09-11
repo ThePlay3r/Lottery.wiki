@@ -5,7 +5,7 @@ This Wiki Page is created to make working with the Lottery plugin as easy as pos
 
 ### How To Setup
 1. [Setup PLJRApi](https://github.com/ThePlay3r/PLJRApi/wiki)
-2. Put `Marriage.jar` into your plugins folder.
+2. Put `Lottery.jar` into your plugins folder.
 3. Restart server
 4. You're **done**!
 
