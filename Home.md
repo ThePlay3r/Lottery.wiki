@@ -1,17 +1,40 @@
 # Home
 
+###### This Wiki Page is created to make working with the Lottery plugin as easy as possible.
 ----
-This Wiki Page is created to make working with the Lottery plugin as easy as possible.
 
-### How To Setup
-1. [Setup PLJRApi](https://github.com/ThePlay3r/PLJRApi/wiki)
-2. Put `Lottery.jar` into your plugins folder.
-3. Restart server
-4. You're **done**!
+#### Do you have any issues with the plugin? <br>
+Feel free to create a new [`issue`](https://github.com/ThePlay3r/Lottery/issues) here on GitHub, or contact me on **discord**. (`theplay3r#4553`)
 
-### Additional Setup
-- [Default Configuration](https://github.com/ThePlay3r/Lottery/blob/master/src/main/resources/config.yml)
+# Navigation
 
-### Other
-- [Commands and Permissions](https://github.com/ThePlay3r/Lottery/wiki/Commands-And-Permissions)
-- [Placeholders](https://github.com/ThePlay3r/Lottery/wiki/Placeholders)
+<details>
+ <summary>🔧 Setup</summary>
+
+**|** [`PLJRApi Setup`](https://github.com/ThePlay3r/PLJRApi/wiki) <br>
+**|** [`Plugin Setup`](https://github.com/ThePlay3r/Lottery/wiki/Setup)
+</details>
+
+<details>
+ <summary>📥 Download</summary>
+
+**|** [`PLJRApi Download`](https://github.com/ThePlay3r/PLJRApi/releases/latest) <br>
+**|** [`Latest`](https://github.com/ThePlay3r/Lottery/releases/latest) <br>
+**|** [`Releases`](https://github.com/ThePlay3r/Lottery/releases)
+</details>
+
+<details>
+ <summary>🎮 Commands & Permissions</summary>
+
+**|** [`Overview`](https://github.com/ThePlay3r/Lottery/wiki/Commands-And-Permissions#overview) <br>
+**|** [`Player Commands`](https://github.com/ThePlay3r/Lottery/wiki/Commands-And-Permissions#player-commands) <br>
+**|** [`Admin Commands`](https://github.com/ThePlay3r/Lottery/wiki/Commands-And-Permissions#admin-commands)
+</details>
+
+<details>
+ <summary>📁 Configuration</summary>
+
+**|** [`Default Configuration`](https://github.com/ThePlay3r/Lottery/blob/master/src/main/resources/config.yml) <br>
+**|** [`General Usage`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+**|** [`Placeholders`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+</details>
