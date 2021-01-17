@@ -36,5 +36,5 @@ Feel free to create a new [`issue`](https://github.com/ThePlay3r/Lottery/issues)
 
 **|** [`Default Configuration`](https://github.com/ThePlay3r/Lottery/blob/master/src/main/resources/config.yml) <br>
 **|** [`General Usage`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage) <br>
-**|** [`Placeholders`](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+**|** [`Placeholders`](https://github.com/ThePlay3r/Lottery/wiki/Placeholders)
 </details>
